@@ -12,7 +12,7 @@
     "cv_hero_Jach9H": {
       "type": "cv-hero",
       "custom_css": [
-        "h1, h2 {color: #ff0000;}"
+        "h1,h2 {color: #ff0000;}"
       ],
       "name": "CV · Bandeau d'accueil",
       "settings": {
@@ -313,6 +313,7 @@
         "button_label": "Prendre rendez-vous",
         "phone": "",
         "button_link": "",
+        "image": "shopify://shop_images/PHOTO_ATELIER_RC_BIKE.jpg",
         "chip": "Toutes marques, VAE compris",
         "brands_title": "Les marques du magasin"
       }
