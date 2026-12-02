@@ -25,6 +25,28 @@
         "padding-block-end": 15
       }
     },
+    "cv_photos_YddtzL": {
+      "type": "cv-photos",
+      "blocks": {
+        "photo_PEqT8b": {
+          "type": "photo",
+          "settings": {
+            "image": "shopify://shop_images/rc-bike-agen-logo.png",
+            "caption": "",
+            "alt": ""
+          }
+        }
+      },
+      "block_order": [
+        "photo_PEqT8b"
+      ],
+      "name": "CV · Galerie photos",
+      "settings": {
+        "eyebrow": "Le magasin",
+        "heading": "Un magasin à parcourir",
+        "subheading": "Vélos de route, VTT, électriques et équipement : tout se voit et s'essaie à Agen."
+      }
+    },
     "header_section": {
       "type": "header",
       "blocks": {
@@ -111,6 +133,7 @@
   },
   "order": [
     "header_announcements_9jGBFp",
+    "cv_photos_YddtzL",
     "header_section"
   ]
 }
